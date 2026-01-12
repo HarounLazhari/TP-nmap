@@ -1,0 +1,15 @@
+$TTL	604800
+@	IN	SOA	localhost. root.localhost. (
+			      2		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+;
+@	IN	NS	pri.nuage.
+pri	IN	A	10.16.10.2
+web0	IN	A	10.16.10.80
+web1	IN	A	10.16.10.81
+web2	IN	A	10.16.10.82
+web3	IN	A	10.16.10.83
+web4	IN	A	10.16.10.84
