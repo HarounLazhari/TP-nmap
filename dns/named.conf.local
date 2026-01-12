@@ -1,8 +1,0 @@
-zone "nuage" {
-        type master;
-        file "/etc/bind/for.nuage";
- };
-zone "16.10.in-addr.arpa" {
-        type master;
-        file "/etc/bind/rev.nuage";
- };
